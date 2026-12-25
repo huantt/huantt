@@ -72,7 +72,7 @@
 
 <div align="right">
 
-*Updated at: 2026-12-25T06:00:02Z - by **[huantt/article-listing](https://github.com/huantt/article-listing)***
+*Updated at: 2026-12-25T13:47:29Z - by **[huantt/article-listing](https://github.com/huantt/article-listing)***
 
 </div>
 
@@ -103,18 +103,18 @@ Partly Cloudy
     </tr>
     <tr>
         <th>Temperature</th>
-        <td>17.3 °C</td><td>17 °C</td><td>16.5 °C</td><td>16 °C</td><td>15.2 °C</td><td>15.1 °C</td><td>15.1 °C</td><td>15.2 °C</td><td>15.6 °C</td><td>16.1 °C</td><td>16.6 °C</td><td>17.1 °C</td><td>17.7 °C</td><td>18.2 °C</td><td>18.5 °C</td><td>18.6 °C</td><td>18.5 °C</td><td>17.5 °C</td><td>16.5 °C</td><td>15.8 °C</td><td>15.5 °C</td><td>15.2 °C</td><td>14.9 °C</td><td>14.7 °C</td>
+        <td>17.3 °C</td><td>17 °C</td><td>16.5 °C</td><td>16 °C</td><td>15.2 °C</td><td>15.1 °C</td><td>15.1 °C</td><td>15.2 °C</td><td>15.6 °C</td><td>16.1 °C</td><td>16.5 °C</td><td>17 °C</td><td>17.6 °C</td><td>18.2 °C</td><td>18.7 °C</td><td>18.9 °C</td><td>18.9 °C</td><td>17.7 °C</td><td>16.6 °C</td><td>15.8 °C</td><td>15.3 °C</td><td>14.9 °C</td><td>14.4 °C</td><td>14.1 °C</td>
     </tr>
     <tr>
         <th>Wind</th>
-        <td>12.6 kph</td><td>14 kph</td><td>15.5 kph</td><td>17.3 kph</td><td>19.4 kph</td><td>19.1 kph</td><td>18.7 kph</td><td>18.4 kph</td><td>18.4 kph</td><td>18.7 kph</td><td>19.1 kph</td><td>19.4 kph</td><td>19.1 kph</td><td>19.1 kph</td><td>18.4 kph</td><td>17.6 kph</td><td>15.8 kph</td><td>14.4 kph</td><td>12.6 kph</td><td>10.8 kph</td><td>10.4 kph</td><td>10.1 kph</td><td>10.4 kph</td><td>12.2 kph</td>
+        <td>12.6 kph</td><td>14 kph</td><td>15.5 kph</td><td>17.3 kph</td><td>19.4 kph</td><td>19.1 kph</td><td>18.7 kph</td><td>18.4 kph</td><td>18.4 kph</td><td>18.7 kph</td><td>19.1 kph</td><td>19.4 kph</td><td>19.8 kph</td><td>19.1 kph</td><td>18 kph</td><td>17.3 kph</td><td>15.8 kph</td><td>13.7 kph</td><td>11.2 kph</td><td>9 kph</td><td>8.6 kph</td><td>8.6 kph</td><td>9 kph</td><td>10.8 kph</td>
     </tr>
 </table>
 
 
 <div align="right">
 
-*Updated at: 2026-12-25T06:00:04Z - by **[huantt/weather-forecast](https://github.com/huantt/weather-forecast)***
+*Updated at: 2026-12-25T13:47:31Z - by **[huantt/weather-forecast](https://github.com/huantt/weather-forecast)***
 
 </div>
 
